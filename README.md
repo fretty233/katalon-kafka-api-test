@@ -1,0 +1,10 @@
+## Features
+- REST API Testing (POST & GET)
+
+## How to Run
+- Open di Katalon
+- Run Test Suite TS_All
+
+## Kafka
+- Topic: test-topic
+- Server: localhost:9092
